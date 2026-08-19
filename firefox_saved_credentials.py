@@ -261,16 +261,16 @@ def load_libnss():
         if SYS64:
             locations: list[str] = [
                 "",  # Current directory or system lib finder
-                os.path.expanduser("~\\AppData\\Local\\Mozilla Firefox"),
-                os.path.expanduser("~\\AppData\\Local\\Mozilla Thunderbird"),
-                os.path.expanduser("~\\AppData\\Local\\Nightly"),
-                os.path.expanduser("~\\AppData\\Local\\SeaMonkey"),
-                os.path.expanduser("~\\AppData\\Local\\Waterfox"),
                 "C:\\Program Files\\Mozilla Firefox",
                 "C:\\Program Files\\Mozilla Thunderbird",
                 "C:\\Program Files\\Nightly",
                 "C:\\Program Files\\SeaMonkey",
                 "C:\\Program Files\\Waterfox",
+                os.path.expanduser("~\\AppData\\Local\\Mozilla Firefox"),
+                os.path.expanduser("~\\AppData\\Local\\Mozilla Thunderbird"),
+                os.path.expanduser("~\\AppData\\Local\\Nightly"),
+                os.path.expanduser("~\\AppData\\Local\\SeaMonkey"),
+                os.path.expanduser("~\\AppData\\Local\\Waterfox"),
             ]
         else:
             locations: list[str] = [
